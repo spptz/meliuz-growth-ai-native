@@ -1,6 +1,6 @@
 # Instruções do Agente AI-Native (System Prompt)
 
-Este documento contém o *System Prompt* (instruções de sistema) projetado para ser configurado no Claude Projects, Custom GPTs ou ambiente Cursor. [cite_start]Ele define o comportamento da IA para automatizar a análise dos testes A/B utilizando o script Python criado[cite: 19, 20].
+Este documento contém o *System Prompt* (instruções de sistema) projetado para ser configurado no Claude Projects, Custom GPTs ou ambiente Cursor. Ele define o comportamento da IA para automatizar a análise dos testes A/B utilizando o script Python criado.
 
 ---
 
